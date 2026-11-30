@@ -41,6 +41,11 @@ sounds:
     category: Synth - Granular Pad
     tonality: maybe a piano based reverbed pad
 
+  strings_pad:
+    category: Synth - Granular Pad
+    tonality: sounds like strings but without any of the artifacts that come with
+      a real stringed instrument, so i assume its a granular sample
+
   heavenly_instrumental_swell:
     category: Synth - Swell
     tonality: piano based reverbed swell
@@ -50,9 +55,17 @@ sounds:
     tonality: this is a classic vocal reverse reverb throw. 
       swells for a bar
 
+  vocals_background:
+    category: Vocals - Background
+    tonality: Some Ooo like vowel sounds with a lot of reverb in the background
+
   clicky_percussion:
     category: Drums - Other Percussive
     tonality: sort of a clicky-clacky shaker sound
+
+  metallic_percussion:
+    category: Drums - Other Percussive
+    tonality: sort of a metallic quick transient sound. maybe some small delay
 
   synth_swell:
     category: Synth - Swell
@@ -63,6 +76,14 @@ sounds:
 
   reverse_cymbal:
     category: Drums - Reverse Cymbal
+
+  hat_fill_transitionary:
+    category: Drums - Hats
+    tonality: a quick gentle hat fill
+
+  hat_rhythm:
+    category: Drums - Hats
+    tonality: a sharper hat rhythm that adds energy to the verses
 
 arrangement:
   - section_name: pre intro
@@ -113,6 +134,7 @@ arrangement:
             - 32.1.1 - end
 
       - sound: clicky_percussion
+        pattern: alternates between 8th & 16th notes
         timing:
           active:
             - "1.1.1 - end"
@@ -129,15 +151,13 @@ arrangement:
       - sound: prime_saw_pluck
         pattern: alternates between 8th & quarter notes
           pattern begins usually approx 1 8th note prior to the next bar
-          creating a transitory element as a brief lead / pull 
+          creating a transitionary element as a brief lead / pull 
           into subsequent sections
         timing:
           active: [ "1.1.1 - end" ]
 
       - sound: sharp_shaker
         pattern: prime pattern is 8th notes on the upbeat
-          also has 16th note accents around that prime pattern 
-          every other hit to give it that sort of "shuffle" feeling
         timing:
           active:
             - "9.1.1 - end"
@@ -151,7 +171,13 @@ arrangement:
         pattern: 16th notes
         automation: these seem to gradually increase in volume over approx a bar
           around bar 24.1.1 and again round bar 31 as 
-           a transitory element
+           a transitionary element
+        timing:
+          active:
+            - "17.1.1 - end"
+
+      - sound: hat_rhythm
+        pattern: 16th note based rhythm
         timing:
           active:
             - "17.1.1 - end"
@@ -168,8 +194,142 @@ arrangement:
             - 32.1.1
 
   - section_name: break
+    duration_bars: 34
+    global_transitions: everything stops playing and gradually fades out at 32.1.1
+      A reverse vocal reverb throw occurs approx 1 bar prior to next section
+      as a transitionary element
+    elements:
+      - sound: prime_saw_pluck
+        pattern: alternates between 8th & quarter notes
+          pattern begins usually approx 1 8th note prior to the next bar
+          creating a transitionary element as a brief lead / pull
+          into subsequent sections
+        timing:
+          active: [ "1.1.1 - end" ]
+
+      - sound: bass
+        timing:
+          active:
+            - "1.1.1 - 32.1.1"
+
+      - sound: vocals_background
+        timing:
+          active:
+            - "1.1.1 - end"
+
+      - sound: strings_pad
+        automation: I think that a hi pass opens up a bit more during the break
+          exposing more high end frequencies
+        timing:
+          active:
+            - "1.1.1 - end"
+
+      - sound: metallic_percussion
+        timing:
+          active:
+            - "21.1.1 - end"
+
+      - sound: hat_fill_transitionary
+        timing:
+          hits:
+            - 32.1.1
+
+
+      - sound: reverse_vocal_reverb_swell
+        timing:
+          hits:
+            - 34.1.1
+
+  - section_name: verse b
     duration_bars: 32
     elements:
-      -
+      - sound: kick
+        timing:
+          active:
+            - "1.1.1 - end"
+          mutes:
+            - 16.4.1
+            - 32.1.1 - end
+
+      - sound: clicky_percussion
+        pattern: alternates between 8th & 16th notes
+        timing:
+          active:
+            - "1.1.1 - end"
+
+      - sound: bass
+        timing:
+          active:
+            - "1.1.1 - end"
+
+      - sound: heavenly_instrumental_pad
+        timing:
+          active: [ "1.1.1 - end" ]
+
+      - sound: prime_saw_pluck
+        pattern: alternates between 8th & quarter notes
+          pattern begins usually approx 1 8th note prior to the next bar
+          creating a transitionary element as a brief lead / pull
+          into subsequent sections
+        timing:
+          active: [ "1.1.1 - end" ]
+
+      - sound: sharp_shaker
+        pattern: prime pattern is 8th notes on the upbeat
+        timing:
+          active:
+            - "9.1.1 - end"
+
+      - sound: synth_swell
+        timing:
+          active:
+            - "13.1.1 - 17.1.1"
+
+      - sound: soft_shaker
+        pattern: 16th notes
+        automation: these seem to gradually increase in volume over approx a bar
+          around bar 24.1.1 and again round bar 31 as
+          a transitionary element
+        timing:
+          active:
+            - "1.1.1 - end"
+
+      - sound: clap
+        pattern: 4 on the floor (2 & 4)
+        timing:
+          active:
+            - "17.1.1 - end"
+
+      - sound: hat_rhythm
+        pattern: 16th note based rhythm, not every 16th notes
+        timing:
+          active:
+            - "17.1.1 - end"
+
+      - sound: reverse_cymbal
+        timing:
+          hits:
+            - 32.1.1
+
+
+  - section_name: outro
+    duration_bars: 8
+    elements:
+      - sound: bass
+        timing:
+          active:
+            - "1.1.1 - 32.1.1"
+
+      - sound: vocals_background
+        timing:
+          active:
+            - "1.1.1 - end"
+
+      - sound: strings_pad
+        automation: I think that a hi pass opens up a bit more during the break
+          exposing more high end frequencies
+        timing:
+          active:
+            - "1.1.1 - end"
 
 
