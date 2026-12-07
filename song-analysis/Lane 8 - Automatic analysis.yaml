@@ -122,20 +122,20 @@ arrangement:
       - sound: vocal_string_pad
         pattern: Stays primarily on one note but goes a bit higher for a beat or so intermittently.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: trebly_kick
         pattern: Standard driving beat.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: tonal_tom
         pattern: Replaces standard snare placement in the groove.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: simple_pluck
         pattern: Simple melodic progression.
         pattern_variation: 8.1.1 Melody harmonizes as it leads into the second phrase.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_bass
         pattern: Enters to support the groove.
         timing:
@@ -156,11 +156,11 @@ arrangement:
       - sound: main_bass
         pattern: Continuous underlying rhythm.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: simple_pluck
         pattern: Simple melodic progression.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: transition_pad_swell
         pattern: Swells up and cuts out right before the verse starts.
         timing:
@@ -178,11 +178,11 @@ arrangement:
       - sound: simple_pluck
         pattern: Simple melody.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_vocals
         pattern: Continuous lyrical phrasing.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: falsetto_fx
         pattern: Occurs in the background.
         timing:
@@ -198,15 +198,15 @@ arrangement:
       - sound: reese_bass
         pattern: Driving low-end rhythm.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: simple_pluck
         pattern: Continuous simple melody.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: tommy_drum_beat
         pattern: Replaces standard drum patterns.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: transition_pad_swell
         pattern: Swells in and cuts out just prior to the verse.
         timing:
@@ -218,20 +218,20 @@ arrangement:
       - sound: snare_clap
         pattern: Enters strongly on beats 2 and 4.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_vocals
         pattern: Sings main verse phrasing.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: falsetto_fx
         pattern: Occurs intermittently in the background.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: distorted_pluck
         pattern: Core melodic progression.
         automation: Fades in and out throughout the section.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: hiss_fx
         pattern: Adds atmospheric texture.
         timing:
@@ -275,23 +275,23 @@ arrangement:
       - sound: aggressive_saw_pad
         pattern: Takes center stage, playing the same melody as the pluck.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: falsetto_fx
         pattern: Occurs throughout the section.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_kick
         pattern: Four-on-the-floor rhythm.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_snare
         pattern: Backbeat on 2 and 4.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_bass
         pattern: Follows the chord progression.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: hiss_fx
         pattern: Accompanies the transition to subtlety.
         timing:
@@ -303,11 +303,11 @@ arrangement:
       - sound: falsetto_fx
         pattern: Continuous through the outro.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: simple_pluck
         pattern: Core melodic progression returns isolated.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_snare
         pattern: Snare fill leading into the second half of the outro.
         timing:

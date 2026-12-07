@@ -106,11 +106,11 @@ arrangement:
       - sound: pad_vocals
         pattern: Continuous underlying presence.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_pad
         automation: Cutoff frequency raises continually from 9.1.1 - 25.1.1.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: synth_lead
         automation: Cutoff frequency raises continually alongside the pad.
         timing:
@@ -134,26 +134,26 @@ arrangement:
         pattern_variation: 25.1.1 Merges with another synth; original sound dies out and cutoff drops.
         automation: Cutoff raises and falls slightly throughout.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_kick
         pattern: Four-on-the-floor beat (hitting on 1, 2, 3, 4).
         automation: Fades away around 29.1.1.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_snare
         pattern: Hits consistently on beats 2 and 4.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: sixteenth_hats
         pattern: Continuous 16th-note rhythm.
         automation: The "1 e and a" notes increase in volume slightly before going into the 2nd beat with the snare.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: reese_bass
         pattern: 1/4 note rhythm throughout the chorus.
         automation: Filter is heavily LFO'd. Bass fades away around 29.1.1.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: swell_vocal_fx
         pattern: Swells in and dies back out.
         timing:
@@ -171,7 +171,7 @@ arrangement:
         notes: Similar to the first intro.
         pattern: Continuous underlying presence with slightly different lyrics.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: synth_lead
         notes: Heavily filtered.
         pattern: Plays a very cut-off minor melody just before 9.1.1.
@@ -192,11 +192,11 @@ arrangement:
       - sound: synth_lead
         automation: Cutoff remains pretty high throughout.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_pad
         automation: Cutoff frequency rises from 17.1.1 - 33.1.1
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: high_pitched_transition
         pattern: Leads directly into the snare buildup.
         timing:
@@ -218,26 +218,26 @@ arrangement:
         notes: Different sample or louder/less cutoff compared to Chorus A.
         pattern: Four-on-the-floor beat.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_snare
         notes: Different sample or louder/less cutoff compared to Chorus A.
         pattern: Hits on beats 2 and 4.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: trebly_pad
         pattern: Maintains chords throughout the section.
         pattern_variation: Shifts notes slightly around 4.1.1.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_bass
         pattern: 1/4 note rhythm.
         automation: Filter is heavily LFO'd.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: synth_leads
         pattern: Core melodic progression.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: odd_percussion
         pattern: Single odd percussive accent.
         timing:

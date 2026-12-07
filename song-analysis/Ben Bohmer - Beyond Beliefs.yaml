@@ -118,12 +118,12 @@ arrangement:
       - sound: shaker_noise_hats
         pattern: 16th notes
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: warm_arp
         pattern: 16th & 8th notes intermixed pattern
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: melodic_tom
         pattern: x.2.4, x.3.2
@@ -136,7 +136,7 @@ arrangement:
       - sound: treble_click
         pattern: Every 3rd beat
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: prime_pluck
         pattern: shifts between 8th & quarter notes.
@@ -151,19 +151,19 @@ arrangement:
       - sound: shaker_noise_hats
         pattern: 16th notes
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: metallic_hit
         pattern: x.1.3 and x.3.3, repeating every bar
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: kick
         pattern: 4 on the floor but with an extra kick on x.3.3.
           The extra kick is not quite as loud or full in terms
           of frequency range. It also seems to be a slightly higher pitch
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
           mutes:
             - "16.4.1"
             - "32.4.1"
@@ -180,11 +180,11 @@ arrangement:
       - sound: warm_arp
         pattern: 16th & 8th notes intermixed pattern
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: bass
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: prime_pluck
         pattern: shifts between 8th & quarter notes.
@@ -251,19 +251,19 @@ arrangement:
     elements:
       - sound: saturated_sustained_saw
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: warm_arp
         pattern: 16th & 8th notes intermixed pattern
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: shaker_noise_hats
         pattern: 16th notes
         automation: the sound is so heavily attenuated / filtered its barely audible
           at 17.1.1 the volume goes up and filter opens up
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: melodic_tom
         pattern: x.2.4, x.3.2
@@ -319,14 +319,14 @@ arrangement:
       - sound: shaker_noise_hats
         pattern: 16th notes
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: kick
         pattern: 4 on the floor but with an extra kick on x.3.3.
           The extra kick is not quite as loud or full in terms
           of frequency range. It also seems to be a slightly higher pitch
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
           mutes:
             - "28.1.1 - 29.1.1"
             - "59.1.1 - end"
@@ -342,11 +342,11 @@ arrangement:
       - sound: warm_arp
         pattern: 16th & 8th notes intermixed pattern
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: bass
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: prime_pluck
         pattern: shifts between 8th & quarter notes.
@@ -414,27 +414,26 @@ arrangement:
     elements:
       - sound: kick
         timing:
-          active:
-            - "1.1.1 - end"
+          active: constant
 
       - sound: bass
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: metallic_hit
         pattern: x.1.3 and x.3.3, repeating every bar
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: warm_arp
         pattern: 16th & 8th notes intermixed pattern
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: shaker_noise_hats
         pattern: 16th notes
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: prime_pluck
         pattern: shifts between 8th & quarter notes.

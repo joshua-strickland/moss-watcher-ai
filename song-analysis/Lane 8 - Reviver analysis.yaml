@@ -138,7 +138,7 @@ arrangement:
         pattern: >
           Occurs about once every 4 bars, on beats 1 and 3
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_saw
         pattern: >
           Core melody utilizing a quick portamento (glide) between notes.
@@ -170,36 +170,36 @@ arrangement:
         pattern: >
           Driving the core melody.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: sonar_ping
         notes: >
           Long reverb tail (lasting 5-10s).
         pattern: >
           Similar pattern as verses, with one prominent lower-pitch ping around beat 2.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_kick
         pattern: >
           Driving 4/4 rhythm.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_snare
         pattern: >
           Sharp hits on beats 2 and 4.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: mid_vocal_chop
         pattern: >
           Occurs intermittently.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: sub_bass
         pattern: >
           Driving bassline following the progression.
         automation: >
           Sidechained heavily to the kick.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_closed_hat
         pattern: >
           Driving 16th-note rhythm to establish peak groove.
@@ -219,7 +219,7 @@ arrangement:
         pattern: >
           The piano melody from the intro returns.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_arp
         automation: >
           Crescendos toward the next section.
@@ -249,36 +249,36 @@ arrangement:
         pattern: >
           Driving the core melody.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: sonar_ping
         notes: >
           Long reverb tail (lasting 5-10s).
         pattern: >
           Similar pattern as verses, with one prominent lower-pitch ping around beat 2.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_kick
         pattern: >
           Driving 4/4 rhythm.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_snare
         pattern: >
           Sharp hits on beats 2 and 4.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: mid_vocal_chop
         pattern: >
           Occurs intermittently.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: sub_bass
         pattern: >
           Driving bassline following the progression.
         automation: >
           Sidechained heavily to the kick.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_closed_hat
         pattern: >
           Driving 16th-note rhythm to establish peak groove.
@@ -297,7 +297,7 @@ arrangement:
         automation: >
           Progressively low-pass filtered and faded out to prepare for DJ mix transition.
         timing:
-          active: ["1.1.1 - 17.1.1"]
+          active: constant
       - sound: warm_saw
         notes: >
           Single-layer sawtooth.
@@ -306,4 +306,4 @@ arrangement:
         automation: >
           Progressively low-pass filtered and faded out.
         timing:
-          active: ["1.1.1 - 17.1.1"]
+          active: constant

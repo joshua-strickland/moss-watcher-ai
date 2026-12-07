@@ -148,11 +148,11 @@ arrangement:
       - sound: ocean_foley
         timing:
           description: not audible all the time, comes and goes like waves
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: saw_pad
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
   - section_name: intro
     duration_bars: 8
@@ -160,7 +160,7 @@ arrangement:
       - sound: lead_keys
         pattern: dotted eighth note kind of melody
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: background_vocals
         pattern: plays one note with a fairly long decay every 2 bars
@@ -175,7 +175,7 @@ arrangement:
 
       - sound: saw_pad
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: rhythm_keys
         notes: the rhythm chord keys enter here
@@ -193,7 +193,7 @@ arrangement:
     elements:
       - sound: lead_keys
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: rhythm_keys
         notes: Hi cut filter applied, maybe a bit of distortion
@@ -214,13 +214,13 @@ arrangement:
       - sound: lead_vocals
         automation: hi cut gradually adjusts up and down as section progresses
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: shaker
         pattern: just a single shake on upbeats
         pattern_variation: on bar 13.1.1, pattern changes to 2 16th note shakes, starting on upbeats
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: snap_clap
         pattern: 2nd and 4th beat
@@ -255,46 +255,46 @@ arrangement:
       - sound: kick
         pattern: 4 on the floor
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: snap_clap
         pattern: 2nd and 4th beat
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: reverse_snap_clap
         pattern: every 4th clap hit
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: hats
         pattern: 4 on the floor
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
           mutes: ["8.4.3"]
 
       - sound: wood_block
         pattern: 1.2.4, 2.2.3, repeating every 2 bars
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: vocal_ambience
         pattern: every bar a new vocal sound strikes and then fades out over approx 2-3 beats
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: swell_bass
         pattern: 1.1.1, 3.1.1, 4.1.1, 4.3.1 repeating every 4 bars
         pattern_variation: Occasionally there is another swell on 4.4.1
           On 8.4.1, bass is heavily muted to lower and raise tension prior to next bar
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: swell_synth
         pattern: 1.1.1, 3.1.1, 4.1.1, 4.3.1 repeating every 4 bars
         pattern_variation: Occasionally there is another swell on 4.4.1
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: transition_pluck
         pattern: Just a single hit as a transitionary piece
@@ -304,7 +304,7 @@ arrangement:
       - sound: background_synth_hit
         pattern: 2nd and 4th beats
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: vocal_chop
         timing:
@@ -315,7 +315,7 @@ arrangement:
           9.1.1 - begins to become "clearly" audible, though still very quiet  hi cut begins ascending for 8 bars
           17.1.1 - hi cut resets to a slightly lower frequency cut off point
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: gentle_keys
         timing:
@@ -333,24 +333,24 @@ arrangement:
       - sound: shaker
         pattern: 2 16th note shakes, starting on upbeats
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: gentle_keys
         notes: this keys layer fades in and out with the synth pluck layer, which plays identical notes
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: gentle_keys_synth
         notes: This synth layer fades in and out with the keys layer, which plays identical notes
         pattern: this follows the background gently keys melody, but is a synth layer.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: swell_bass
         pattern: 1.1.1, 3.1.1, 4.1.1, 4.3.1 repeating every 4 bars
         pattern_variation: Occasionally there is another swell on 4.4.1
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
           mutes: ["16.4.1 - end"]
 
       - sound: saw_swell
@@ -366,18 +366,18 @@ arrangement:
       - sound: kick
         pattern: 4 on the floor
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
           mutes: ["16.3.1", "16.4.1"]
 
       - sound: snap_clap
         pattern: 2nd and 4th beat
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: reverse_snap_clap
         pattern: every 4th clap hit
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: noise_sweep
         timing:
@@ -389,35 +389,35 @@ arrangement:
       - sound: kick
         pattern: 4 on the floor
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: snap_clap
         pattern: 2nd and 4th beat
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: hats
         pattern: 4 on the floor
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
           mutes: ["8.4.3"]
 
       - sound: wood_block
         pattern: 1.2.4, 2.2.3, repeating every 2 bars
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: swell_bass
         pattern: 1.1.1, 3.1.1, 4.1.1, 4.3.1 repeating every 4 bars
         pattern_variation: Occasionally there is another swell on 4.4.1
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: swell_synth
         pattern: 1.1.1, 3.1.1, 4.1.1, 4.3.1 repeating every 4 bars
         pattern_variation: Occasionally there is another swell on 4.4.1
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: transition_pluck
         pattern: Just a single hit as a transitionary piece
@@ -438,7 +438,7 @@ arrangement:
         automation: filter is entirely open this time.
           hi cut filter begins descending approx 4.1.1, opens up again around 7.1.1
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: gentle_keys
         timing:
@@ -450,28 +450,28 @@ arrangement:
       - sound: shaker
         pattern: 2 16th note shakes, starting on upbeats
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: lead_vocals
         automation: filter is entirely open this time.
           hi cut filter begins descending approx 4.1.1, opens up again around 7.1.1
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: kick
         pattern: 4 on the floor
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: gentle_keys
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: swell_bass
         pattern: 1.1.1, 3.1.1, 4.1.1, 4.3.1 repeating every 4 bars
         pattern_variation: Occasionally there is another swell on 4.4.1
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
   - section_name: outro 2
     duration_bars: 16
@@ -480,4 +480,4 @@ arrangement:
         notes: little filter if any applied
         pattern: same melody as intro
         timing:
-          active: ["1.1.1 - end"]
+          active: constant

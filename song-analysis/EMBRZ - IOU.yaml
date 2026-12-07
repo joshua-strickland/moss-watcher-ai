@@ -70,8 +70,7 @@ arrangement:
         tonality: the side chain does not end after the kick
           the final note is given a lengthy amount of reverb decay & delay
         timing:
-          active:
-            - "1.1.1 - end"
+          active: constant
           mutes:
             - 8.4.1
 
@@ -79,39 +78,34 @@ arrangement:
         automation: seems moderately high passed, not super brittle,
           but lot of low end sub 300hz content removed
         timing:
-          active:
-            - 1.1.1 - end
+          active: constant
 
       - sound: background_vocals
         tonality: the final note is given a lengthy amount of reverb decay & delay
-        timing: 1.1.1 - end
+        timing:
+          active: constant
 
       - sound: synth_pad
         timing:
-          active:
-            - 1.1.1 - end
+          active: constant
 
   - section_name: pre-verse
     duration_bars: 8
     elements:
       - sound: synth_pad
         timing:
-          active:
-            - 1.1.1 - end
+          active: constant
 
       - sound: kick
         automation: seems moderately high passed, not super brittle,
           but lot of low end sub 300hz content removed
         timing:
-          active:
-            - 1.1.1 - end
+          active: constant
 
       - sound: gritty_low_mid_saw_pluck
         timing:
-          active:
-            - 1.1.1 - end
+          active: constant
 
       - sound: soft_shaker
         timing:
-          active:
-            - 1.1.1 - end
+          active: constant

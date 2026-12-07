@@ -27,9 +27,9 @@ When denoting a span of time (e.g., an element that plays for 8 bars), use the e
 - If an element is present in *both* bar 15 and bar 16, its span is `15.1.1 - 17.1.1` (because it lasts through the entirety of bar 16, ending at the moment bar 17 begins).
 
 ## 3. Open-Ended Timings
-If an element starts at a specific position and continues until the end of the section, use `end` as the end position.
+If an element starts mid-section at a specific position and continues until the end of the section, use `end` as the end position.
 - **Correct:** `17.1.1 - end`
-- **Correct:** `1.1.1 - end` (plays for the whole section; replaces the old `constant`)
+- **Whole-Section Shortcut:** When a sound plays from the very start through the end of a section, use `active: constant` instead of `active: ["1.1.1 - end"]` (see Section 7).
 - **Incorrect:** `17.1.1 and on`, `bar 17 and on`
 
 ## 4. Single Hits and Exact Placements
@@ -81,7 +81,7 @@ Every element has a `timing` object describing *when* it plays, using the notati
 ```yaml
 timing:
   description: free text, for loose or approximate timing
-  active:                 # spans where the sound plays
+  active:                 # spans where the sound plays, OR `active: constant` for the whole section
     - "1.1.1 - 9.1.1"
     - "17.1.1 - end"
   hits:                   # single moments (entries, one-shots, fills)
@@ -98,6 +98,7 @@ timing:
 
 Rules:
 - At least one of `active`, `hits` or `repeat` is required; `description` alone is not enough.
+- Use `active: constant` whenever the sound plays across the whole section; it can still be paired with `mutes` to carve out drop-outs (e.g., `active: constant` + `mutes: ["16.4.1"]`).
 - `active`, `hits` and `repeat` combine: the sound plays wherever any of them says it does. `mutes` are then removed from that result.
 - A single-position mute means the hit at that position is dropped.
 - List spans in order and do not overlap them.

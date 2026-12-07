@@ -102,7 +102,7 @@ arrangement:
 
       - sound: prime_saw_pluck
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: vocals
         timing:
@@ -110,7 +110,7 @@ arrangement:
 
       - sound: heavenly_instrumental_pad
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: reverse_vocal_reverb_swell
         timing:
@@ -127,8 +127,7 @@ arrangement:
     elements:
       - sound: kick
         timing:
-          active:
-            - "1.1.1 - end"
+          active: constant
           mutes:
             - 16.4.1
             - 32.1.1 - end
@@ -136,17 +135,15 @@ arrangement:
       - sound: clicky_percussion
         pattern: alternates between 8th & 16th notes
         timing:
-          active:
-            - "1.1.1 - end"
+          active: constant
 
       - sound: bass
         timing:
-          active:
-            - "1.1.1 - end"
+          active: constant
 
       - sound: heavenly_instrumental_pad
         timing:
-          active: [ "1.1.1 - end" ] 
+          active: constant
 
       - sound: prime_saw_pluck
         pattern: alternates between 8th & quarter notes
@@ -154,7 +151,7 @@ arrangement:
           creating a transitionary element as a brief lead / pull 
           into subsequent sections
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: sharp_shaker
         pattern: prime pattern is 8th notes on the upbeat
@@ -205,7 +202,7 @@ arrangement:
           creating a transitionary element as a brief lead / pull
           into subsequent sections
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: bass
         timing:
@@ -214,15 +211,13 @@ arrangement:
 
       - sound: vocals_background
         timing:
-          active:
-            - "1.1.1 - end"
+          active: constant
 
       - sound: strings_pad
         automation: I think that a hi pass opens up a bit more during the break
           exposing more high end frequencies
         timing:
-          active:
-            - "1.1.1 - end"
+          active: constant
 
       - sound: metallic_percussion
         timing:
@@ -245,8 +240,7 @@ arrangement:
     elements:
       - sound: kick
         timing:
-          active:
-            - "1.1.1 - end"
+          active: constant
           mutes:
             - 16.4.1
             - 32.1.1 - end
@@ -254,17 +248,15 @@ arrangement:
       - sound: clicky_percussion
         pattern: alternates between 8th & 16th notes
         timing:
-          active:
-            - "1.1.1 - end"
+          active: constant
 
       - sound: bass
         timing:
-          active:
-            - "1.1.1 - end"
+          active: constant
 
       - sound: heavenly_instrumental_pad
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: prime_saw_pluck
         pattern: alternates between 8th & quarter notes
@@ -272,7 +264,7 @@ arrangement:
           creating a transitionary element as a brief lead / pull
           into subsequent sections
         timing:
-          active: [ "1.1.1 - end" ]
+          active: constant
 
       - sound: sharp_shaker
         pattern: prime pattern is 8th notes on the upbeat
@@ -291,8 +283,7 @@ arrangement:
           around bar 24.1.1 and again round bar 31 as
           a transitionary element
         timing:
-          active:
-            - "1.1.1 - end"
+          active: constant
 
       - sound: clap
         pattern: 4 on the floor (2 & 4)
@@ -317,19 +308,16 @@ arrangement:
     elements:
       - sound: bass
         timing:
-          active:
-            - "1.1.1 - 32.1.1"
+          active: constant
 
       - sound: vocals_background
         timing:
-          active:
-            - "1.1.1 - end"
+          active: constant
 
       - sound: strings_pad
         automation: I think that a hi pass opens up a bit more during the break
           exposing more high end frequencies
         timing:
-          active:
-            - "1.1.1 - end"
+          active: constant
 
 

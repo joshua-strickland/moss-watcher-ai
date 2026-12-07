@@ -93,7 +93,7 @@ arrangement:
     elements:
       - sound: bass
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: female_vocal_pad
         pattern: >
           primarily the volume gated vocals are present
@@ -102,14 +102,14 @@ arrangement:
           active: ["1.1.1 - 9.1.1"]
       - sound: kick
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: hats
         pattern: 16th note fills interchange with constant 8th notes
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: snare
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: piano
         timing:
           active: ["1.1.1 - 9.1.1"]
@@ -119,32 +119,32 @@ arrangement:
     elements:
       - sound: acoustic_guitar
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: kick
         notes: more muted / soft than in chorus
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: hats
         pattern: 16th note fills interchange with constant 8th notes
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: snare
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: clap
         pattern_variation: 16th note fill leads into break a
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: lead_vocals
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: bass
         notes: almost like low end is cut, sounds kinda acoustic somewhat
         timing:
           active: ["9.1.1 - end"]
       - sound: piano
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
   - section_name: break a
     duration_bars: 8
@@ -152,27 +152,27 @@ arrangement:
     elements:
       - sound: acoustic_guitar
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: kick
         notes: more muted / soft than in chorus
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: hats
         pattern: 16th note fills interchange with constant 8th notes
         pattern_variation: fill with open hats occurs on 4.1.1 - 4.2.1
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: ride
         pattern: 8th note
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: snare
         pattern_variation: 16th note fill 4.3.3 - 4.4.3
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: male_vocal_gate
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: lead_vocals
         notes: male voice lead rings in loud and clear
         pattern: matches snare fill, 8th / 16th notes
@@ -182,40 +182,40 @@ arrangement:
         notes: almost like low end is cut, sounds kinda acoustic somewhat
         pattern_variation: 32nd / 16th note prior to verse bass slides in again to transition
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: piano
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
   - section_name: chorus a
     duration_bars: 8
     elements:
       - sound: bass
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: lead_vocals
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: kick
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: hats
         pattern: 16th note fills interchange with constant 8th notes
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: ride
         pattern: 8th note
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: snare
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: piano
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: background_arp
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
   - section_name: Chorus A outro
     duration_bars: 9
@@ -224,7 +224,7 @@ arrangement:
     elements:
       - sound: bass
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: female_vocal_pad
         pattern: >
           primarily the volume gated vocals are present
@@ -233,14 +233,14 @@ arrangement:
           active: ["1.1.1 - 9.1.1"]
       - sound: kick
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: hats
         pattern: 16th note fills interchange with constant 8th notes
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: snare
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: piano
         timing:
           active: ["1.1.1 - 9.1.1"]

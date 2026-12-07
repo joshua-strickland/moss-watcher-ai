@@ -129,15 +129,15 @@ arrangement:
       - sound: lfo_pad
         pattern: Quarter notes.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: vocal_fx
         pattern: Occurs intermittently throughout the section.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: steel_drum_melody
         pattern: Subtle percussive melody.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_hats
         pattern: Rhythmic hat pattern introduced.
         timing:
@@ -159,12 +159,12 @@ arrangement:
       - sound: vocal_fx
         pattern: Continues intermittently.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: warm_synth
         pattern: Comes and goes throughout the section.
         automation: Distortion becomes more aggressive from 9.1.1 - 17.1.1
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: sub_kick
         pattern: Soft driving beat.
         timing:
@@ -186,17 +186,17 @@ arrangement:
         notes: Lighter.
         pattern: Quarter notes, comes and goes.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: automated_pluck
         pattern: Intermittent phrasing.
         automation: Volume automated in and out.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: vocal_fx
         notes: Subtle.
         pattern: Light background presence.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: percussive_snare
         pattern: Hits strictly on the 2nd beats.
         timing:
@@ -215,7 +215,7 @@ arrangement:
       - sound: main_vocals
         pattern: Main melody lines enter.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_kick
         pattern: Four-on-the-floor rhythm.
         timing:
@@ -244,7 +244,7 @@ arrangement:
         notes: Sings "all the brightest lights".
         pattern: Sings main chorus phrasing.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: vocal_harmony
         pattern: Accompanies the main vocal melody.
         timing:
@@ -273,15 +273,15 @@ arrangement:
       - sound: main_vocals
         pattern: Follows Verse A structure.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: plucks
         pattern: Core accompaniment.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_hats
         pattern: Top rhythmic layer.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_kick
         pattern: Half-time; half-notes instead of quarter-notes.
         timing:

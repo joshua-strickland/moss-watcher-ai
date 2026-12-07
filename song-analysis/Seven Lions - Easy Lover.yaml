@@ -157,7 +157,7 @@ arrangement:
         pattern: one swell
         automation: Swell rises in volume over the bar serving to quickly raise energy right from the start
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
   - section_name: Intro
     duration_bars: 8
@@ -174,7 +174,7 @@ arrangement:
           resulting in a quiet-LOUD-quiet or LOUD-quiet pattern. This gives it a 4 on the floor feel, with a bit
           more energy
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: kick
         timing:
@@ -185,7 +185,7 @@ arrangement:
           utilizes a mix of dotted eighth and eighth notes in the following sequence repeating per bar x.1.1, x.1.4, x.2.3, x.3.1, x.3.4, x.4.3.
           it does alternate to eighth notes near the end of bars however.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: granular_swell
         pattern: one swell
@@ -227,7 +227,7 @@ arrangement:
       - sound: kick
         pattern: 4 on the floor
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: soft_snare
         pattern: 2 quick 16th note hits
@@ -238,7 +238,7 @@ arrangement:
         pattern: high energy 16th notes
         automation: starts fairly cut off.  high cut filter expands around 5.1.1, and then gradually expands until end of section.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: slow_attack_accents
         pattern: 2 quick 16th notes
@@ -268,7 +268,7 @@ arrangement:
       - sound: lead_vocals
         pattern: longer held notes than in intro
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: background_vocals
         pattern: longer held notes than in intro. same pattern and notes as background slow attack synth accents
@@ -305,7 +305,7 @@ arrangement:
       - sound: triangle_hit
         pattern: every bar
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: plastic_snare
         timing:
@@ -329,7 +329,7 @@ arrangement:
       - sound: lead_vocals
         pattern: longer held notes than in intro
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: background_vocals
         pattern: longer held notes than in intro. same pattern and notes as background slow attack synth accents
@@ -342,7 +342,7 @@ arrangement:
       - sound: kick
         pattern: 4 on the floor
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: bass_house_hats
         pattern: 2 or 3 rapid 16th note sequences, where the loudest hat always lands on the up beat or And.
@@ -350,15 +350,15 @@ arrangement:
           more energy
         automation: As section begins, these are very very loud, very much like bass house hats.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: unsidechained_bass
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: vocal_chop
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: rapid_pluck
         pattern: quick 2 note 16th note fill
@@ -391,7 +391,7 @@ arrangement:
       - sound: lead_vocals
         pattern: longer held notes than in intro
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: mid_noise_sweep
         timing:
@@ -450,12 +450,12 @@ arrangement:
           resulting in a quiet-LOUD-quiet or LOUD-quiet pattern. This gives it a 4 on the floor feel, with a bit
           more energy
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: kick
         pattern: 4 on the floor
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: soft_snare
         pattern: 2 quick 16th note hits
@@ -466,7 +466,7 @@ arrangement:
         pattern: high energy 16th notes
         automation: starts fairly cut off.  high cut filter expands around 5.1.1, and then gradually expands until end of section.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: gentle_sweep
         timing:
@@ -483,7 +483,7 @@ arrangement:
       - sound: lead_vocals
         pattern: longer held notes than in intro
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
   - section_name: break 3
     duration_bars: 8
@@ -515,7 +515,7 @@ arrangement:
       - sound: triangle_hit
         pattern: every bar
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: plastic_snare
         timing:
@@ -539,7 +539,7 @@ arrangement:
       - sound: lead_vocals
         pattern: longer held notes than in intro
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: background_vocals
         pattern: longer held notes than in intro. same pattern and notes as background slow attack synth accents
@@ -557,7 +557,7 @@ arrangement:
       - sound: clap
         pattern: 2nd and 4th beats
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: phone_arp
         timing:
@@ -588,7 +588,7 @@ arrangement:
         pattern: high energy 16th notes
         automation: starts fairly cut off.  high cut filter expands around 5.1.1, and then gradually expands until end of section.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: slow_attack_accents
         pattern: 2 quick 16th notes
@@ -621,7 +621,7 @@ arrangement:
         pattern: high energy 16th notes
         automation: the sound now sounds a bit like a square wave, less distorted,
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: crash_ride
         timing:

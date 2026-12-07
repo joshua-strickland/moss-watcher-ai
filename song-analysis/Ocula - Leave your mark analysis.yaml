@@ -105,7 +105,7 @@ arrangement:
         pattern: >
           Occurs throughout this minor section
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: sub_bass
         pattern: swell
         automation:
@@ -121,12 +121,12 @@ arrangement:
         notes: hi cut kick
         pattern: 4 on the floor
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: shimmer_pad
         pattern: pad, oscillates between 2 notes
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: lead_pluck
         pattern: >
@@ -137,12 +137,12 @@ arrangement:
         automation:
           The cutoff gradually opens
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: oooo_vocals
         pattern: half note / quarter note
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
   - section_name: Verse A
     duration_bars: 16
@@ -157,25 +157,25 @@ arrangement:
         automation:
           The cutoff gradually opens, faster than in intro
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: kick
         pattern: >
           quarter notes / 4 on the floor
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: hats
         pattern: >
           quarter notes
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: soft_snare
         pattern: >
           2nd & 4th beats
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: supersaw_lead
         pattern: rapid 16th notes, pausing for a 16th note around the And of beat 2
@@ -186,7 +186,7 @@ arrangement:
       - sound: main_vocals
         pattern: eihgth notes primarily, some gaps for space
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
   - section_name: bridge a
     duration_bars: 24
@@ -196,13 +196,13 @@ arrangement:
         pattern: rapid 16th notes, pausing for a 16th note around the And of beat 2
         automation: starts muted and volume & hi cut rise as final bar approaches
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: kick
         pattern: >
           quarter notes / 4 on the floor
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: rapid_hats
         pattern: >
@@ -235,7 +235,7 @@ arrangement:
       - sound: supersaw_lead
         pattern: rapid 16th notes, pausing for a 16th note around the And of beat 2
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: kick
         pattern: >
@@ -247,7 +247,7 @@ arrangement:
         pattern: >
           16th notes, harder hits occurring on quarter notes
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: upbeat_hats
         pattern: >
@@ -258,17 +258,17 @@ arrangement:
       - sound: mid_snare
         pattern: beats 2 and 4
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: bass
         pattern: matches rapid super saw lead, but does not cut out completely on 16ths
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: main_vocals
         pattern: quarter / eighth notes primarily, some gaps for space
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
   - section_name: verse b outro
     chord_progression: unknown
@@ -277,17 +277,17 @@ arrangement:
       - sound: kick
         automation: low pass filter descends gradually
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: main_vocals
         pattern: quarter / eighth notes primarily, some gaps for space
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: shimmer_pad
         pattern: pad, oscillates between 2 notes
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: supersaw_lead
         pattern: rapid 16th notes, pausing for a 16th note around the And of beat 2.
@@ -297,7 +297,7 @@ arrangement:
           volume and potentially cutoff gradually lower
           and the final notes ring out for a few bars into the next section
         timing:
-          active: ["1.1.1 - 17.1.1"]
+          active: constant
 
   - section_name: break
     duration_bars: 16
@@ -305,7 +305,7 @@ arrangement:
       - sound: main_vocals
         pattern: quarter / eighth notes primarily, some gaps for space
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: lead_pluck
         pattern: >
@@ -316,12 +316,12 @@ arrangement:
         automation:
           The cutoff gradually opens
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: shimmer_pad
         pattern: pad, oscillates between 2 notes
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
   - section_name: Verse C
     duration_bars: 16
@@ -338,25 +338,25 @@ arrangement:
         automation:
           The cutoff gradually opens, faster than in intro
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: bass
         notes: soft
         pattern: similar to main synth lead pluck
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: kick
         pattern: >
           quarter notes / 4 on the floor
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: soft_snare
         pattern: >
           2nd & 4th beats
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: supersaw_lead
         pattern: rapid 16th notes, pausing for a 16th note around the And of beat 2
@@ -367,7 +367,7 @@ arrangement:
       - sound: main_vocals
         pattern: eighth notes primarily, some gaps for space
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
   - section_name: bridge b
     duration_bars: 16
@@ -376,13 +376,13 @@ arrangement:
         pattern: rapid 16th notes, pausing for a 16th note around the And of beat 2
         automation: starts muted and volume & hi cut rise as final bar approaches
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: bass
         notes: soft
         pattern: same as rapid super saw lead
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: kick
         pattern: >
@@ -416,7 +416,7 @@ arrangement:
       - sound: supersaw_lead
         pattern: rapid 16th notes, pausing for a 16th note around the And of beat 2
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: kick
         pattern: >
@@ -428,7 +428,7 @@ arrangement:
         pattern: >
           16th notes, harder hits occurring on quarter notes
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: upbeat_hats
         pattern: >
@@ -439,17 +439,17 @@ arrangement:
       - sound: mid_snare
         pattern: beats 2 and 4
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: bass
         pattern: matches rapid super saw lead, but does not cut out completely on 16ths
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: main_vocals
         pattern: quarter / eighth notes primarily, some gaps for space
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: bass_sweep
         pattern: once
@@ -465,16 +465,16 @@ arrangement:
         pattern: rapid 16th notes, pausing for a 16th note around the And of beat 2
         automation: hi cut gradually lowers
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: oooo_vocals
         pattern: half note / quarter note
         automation: hi cut gradually lowers
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: shimmer_pad
         pattern: pad, oscillates between 2 notes
         automation: volume gradually lowers
         timing:
-          active: ["1.1.1 - end"]
+          active: constant

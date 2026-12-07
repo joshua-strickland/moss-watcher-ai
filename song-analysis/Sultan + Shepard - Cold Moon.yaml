@@ -212,7 +212,7 @@ arrangement:
       - sound: swell_synth
         pattern: Hits on 1.1.1, 1.2.3, 1.3.3, 1.4.3, 2.2.3, 2.3.3 repeating this pattern every 2 bars.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: warm_pluck
         pattern:
@@ -220,7 +220,7 @@ arrangement:
           notes ascend then come back to starting note
         automation: hi cut filter gradually ascends up the frequency spectrum
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: whoop_vocal
         pattern: once, but sounds delayed approx every quarter note
@@ -256,13 +256,13 @@ arrangement:
       - sound: intro_bass
         pattern: on 1st beat of each bar
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: kick
         pattern: 4 on the floor
         timing:
           description: 16.3.1 kick cuts out entirely
-          active: ["1.1.1 - end"]
+          active: constant
           mutes: ["16.3.1 - end"]
 
       - sound: hats
@@ -279,7 +279,7 @@ arrangement:
       - sound: swell_pad
         pattern: once
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: warm_pluck
         pattern:
@@ -288,12 +288,12 @@ arrangement:
         automation: hi cut ascends gradually.
           on 12.1.1 - 17.1.1, cut ascends more rapidly. resets on 17.1.1
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: rhythm_gated_synth
         pattern: 16th notes
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: resonant_pad
         timing:
@@ -341,13 +341,13 @@ arrangement:
         notes: Comes in full force as verse a starts
         pattern: on 1st beat of each bar
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: kick
         pattern: 4 on the floor
         timing:
           description: 16.3.1 kick cuts out entirely
-          active: ["1.1.1 - end"]
+          active: constant
           mutes: ["16.3.1 - 17.1.1"]
 
       - sound: snare
@@ -385,16 +385,16 @@ arrangement:
           notes ascend then come back to starting note
         automation: hi cut starts high and descends during the outro
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: rhythm_gated_synth
         pattern: 16th notes
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: all_i_need_vocals
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: gated_swell_riser
         notes: the tail rings out 2-6 bars into the break
@@ -409,7 +409,7 @@ arrangement:
       - sound: sub_bass
         pattern: on 1st beat of each bar
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: hats
         pattern:
@@ -418,13 +418,13 @@ arrangement:
           This results in a sort of quiet-loud-quiet sound
         automation: volume and low pass filter descends into things are almost quiet
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: snare
         pattern: 4 on floor
         automation: high pass filter gradually descends
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
   - section_name: break
     duration_bars: 32
@@ -433,13 +433,13 @@ arrangement:
         pattern: Hits on 1.1.1, 1.2.3, 1.3.3, 1.4.3, 2.2.3, 2.3.3 repeating this pattern every 2 bars.
         automation: There is a low pass at a lower frequnecy cut off here
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: rhythm_gated_synth
         pattern: 16th notes
         automation: low pass filter set to a very low frequency as section begins
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: angelic_pad
         timing:
@@ -463,7 +463,7 @@ arrangement:
       - sound: ey_gated
         timing:
           description: constant?
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: sub_bass
         notes: perhaps some mid bass layers. volume quieter relative to other sections
@@ -515,11 +515,11 @@ arrangement:
           this section the hi cut filter is at a pretty low frequency cutoff
           hi cut filter gradually ascends up the frequency spectrum
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: strings
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: string_synth
         timing:
@@ -546,12 +546,12 @@ arrangement:
           the cutoff frequency begins at or near a high frequency, near or at where the verse b build up automation stopped
           it rises more gradually to expand the filter almost entirely near the end, just prior to the outro
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: sub_bass
         pattern: on 1st beat of each bar
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: kick
         pattern: 4 on the floor
@@ -563,7 +563,7 @@ arrangement:
           its very cut off as section begins
           hi cut filter starts gradually expanding around 9.1.1 to nearly entirely open until verse b ends
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: hats
         pattern:
@@ -571,7 +571,7 @@ arrangement:
           The velocity of each note is a bit different to create a more pronounced 2nd note in between the 1st and 3rd.
           This results in a sort of quiet-loud-quiet sound
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: snare
         pattern: 4 on floor
@@ -591,16 +591,16 @@ arrangement:
         pattern: 16th notes
         automation: the cutoff frequency is a tad lower I think than in verse a
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: angelic_pad
         notes: multitonal synth wash / reverb like sound. volume ducked to quarter notes / with kick
         pattern: pad
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: kick
         notes: full presence
         pattern: 4 on the floor
         timing:
-          active: ["1.1.1 - end"]
+          active: constant

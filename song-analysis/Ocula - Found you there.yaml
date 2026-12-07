@@ -109,13 +109,13 @@ arrangement:
         pattern: >
           pad
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: tremolo_shimmer_pad
         pattern: >
           gated with pseudo random rhythm, otherwise constant
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: main_arp
         pattern: >
@@ -123,13 +123,13 @@ arrangement:
         automation: >
           Low pass filter gradually opens up.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: background_vocals
         pattern: >
           inconsistent
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: kick
         notes: soft intro kick, heavily cut off
@@ -179,14 +179,14 @@ arrangement:
       - sound: warm_bass
         pattern: primarily changes every bar, but intermittently changes on quarter notes
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: kick
         automation: cut off filter expands as soon as verse a begins allowing full frequency presence
         pattern: >
           4 on the floor
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
           mutes: ["16.4.1"]
 
       - sound: hats
@@ -197,18 +197,18 @@ arrangement:
         pattern_variation:
           16th note fills lasting approx 1 beat are utilized as transitory rhythms leading to subsequent bars. IE on 2.4.1
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: snare
         pattern: beats 2 & 4
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: tremolo_shimmer_pad
         pattern: >
           gated with pseudo random rhythm, otherwise constant
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: lead_pluck
         pattern: >
@@ -216,12 +216,12 @@ arrangement:
           more rapid notes occur primarily during transitory rhythms leading to subsequent bars.
           goes to 16th notes as well during some transitory rhythms
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: lead_vocal
         pattern: Plays as transitory, occurring on the "And" of beats 3 or 2
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
   - section_name: chorus A
     duration_bars: 16
@@ -230,12 +230,12 @@ arrangement:
       - sound: warm_bass
         pattern: primarily changes every bar, but intermittently changes on quarter notes
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: kick
         pattern: 4 on the floor
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: hats
         pattern: >
@@ -245,7 +245,7 @@ arrangement:
         pattern_variation:
           16th note fills lasting approx 1 beat are utilized as transitory rhythms leading to subsequent bars. IE on 2.4.1
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: snare
         pattern: >
@@ -253,13 +253,13 @@ arrangement:
         pattern_variation:
           on final bar & beat, 16th note quick fill
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: tremolo_shimmer_pad
         pattern: >
           gated with pseudo random rhythm, otherwise constant
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: lead_pluck
         pattern: >
@@ -267,12 +267,12 @@ arrangement:
           more rapid notes occur primarily during transitory rhythms leading to subsequent bars.
           goes to 16th notes as well during some transitory rhythms
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: lead_vocal
         pattern: Plays as transitory, occurring on the "And" of beats 3 or 2
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: cutoff_sustained_saw
         pattern: pad
@@ -297,34 +297,34 @@ arrangement:
       - sound: warm_bass
         pattern: primarily changes every bar, but intermittently changes on quarter notes
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: kick
         pattern: 4 on the floor
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: sonar_synth
         pattern: pad
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: warm_bell_synth
         pattern: eighth notes
         timing:
           description: constant, but so quiet its almost inaudible from 9.1.1 - 17.1.1
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: tremolo_shimmer_pad
         pattern: >
           gated with pseudo random rhythm, otherwise constant
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: lead_vocal
         pattern: Plays as transitory, occurring on the "And" of beats 3 or 2
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
   - section_name: chorus B
     duration_bars: 16
@@ -333,12 +333,12 @@ arrangement:
       - sound: warm_bass
         pattern: primarily changes every bar, but intermittently changes on quarter notes
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: kick
         pattern: 4 on the floor
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: hats
         pattern: >
@@ -348,23 +348,23 @@ arrangement:
         pattern_variation:
           16th note fills lasting approx 1 beat are utilized as transitory rhythms leading to subsequent bars. IE on 2.4.1
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: snare
         pattern: beats 2 & 4
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: tremolo_shimmer_pad
         pattern: >
           gated with pseudo random rhythm, otherwise constant
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: sonar_synth
         pattern: pad
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: lead_pluck
         pattern: >
@@ -372,18 +372,18 @@ arrangement:
           more rapid notes occur primarily during transitory rhythms leading to subsequent bars.
           goes to 16th notes as well during some transitory rhythms
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: lead_vocal
         pattern: Plays as transitory, occurring on the "And" of beats 3 or 2
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: muffled_vocal_chops
         pattern: eighth notes
         timing:
           description: intermittent
-          active: ["1.1.1 - end"]
+          active: constant
 
   - section_name: post chorus B
     duration_bars: 16
@@ -393,7 +393,7 @@ arrangement:
       - sound: warm_bass
         pattern: primarily changes every bar, but intermittently changes on quarter notes
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: kick
         pattern: 4 on the floor
@@ -407,23 +407,23 @@ arrangement:
           eighth note hits are softer
         pattern_variation: 16th note fills lasting approx 1 beat are utilized as transitory rhythms leading to subsequent bars. IE on 2.4.1
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: snare
         pattern: beats 2 & 4
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: tremolo_shimmer_pad
         pattern: >
           gated with pseudo random rhythm, otherwise constant
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: sonar_synth
         pattern: pad
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: lead_pluck
         pattern: >
@@ -431,13 +431,13 @@ arrangement:
           more rapid notes occur primarily during transitory rhythms leading to subsequent bars.
           goes to 16th notes as well during some transitory rhythms
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: vowel_chops
         pattern: eighth notes
         timing:
           description: intermittent
-          active: ["1.1.1 - end"]
+          active: constant
 
   - section_name: Outro
     duration_bars: 16
@@ -447,14 +447,14 @@ arrangement:
         pattern: >
           pad
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: background_vocals
         pattern: >
           inconsistent
         automation: low pass gradually lowers muting vocals further
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: kick
         notes: soft intro kick, heavily cut off
@@ -475,9 +475,9 @@ arrangement:
       - sound: warm_bass
         pattern: primarily changes every bar, but intermittently changes on quarter notes
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
           
       - sound: warm_bell_synth
         pattern: eighth notes
         timing:
-          active: ["1.1.1 - end"]
+          active: constant

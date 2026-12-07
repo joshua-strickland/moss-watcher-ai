@@ -107,11 +107,11 @@ arrangement:
       - sound: harmonized_whisper
         pattern: Continuous underlying vocal texture.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: smooth_cutoff_pad
         pattern: Constant sustained note.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_bass
         pattern: Driving bassline establishing the chord progression.
         timing:
@@ -130,12 +130,12 @@ arrangement:
       - sound: main_bass
         pattern: Bassline continues as before.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: cutoff_saw_lead
         pattern: Core melody.
         automation: Cutoff frequency gradually rises and lowers throughout the section.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: smooth_cutoff_pad
         pattern: Constant sustained note.
         timing:
@@ -152,15 +152,15 @@ arrangement:
         pattern: Syncopated rhythm on 1a, 2, 2a, 3a, 4, 4a.
         automation: Fades via sidechain compression when the kick drum hits.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_kick
         pattern: Four-on-the-floor rhythm.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_bass
         pattern: Re-enters to support the groove.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: drop_percussion
         pattern: Single odd, out-of-place hit.
         timing:
@@ -180,15 +180,15 @@ arrangement:
       - sound: main_snare
         pattern: New driving drum pattern.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_hats
         pattern: Interlocking groove with the snare.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_vocal
         pattern: Sings lyrical phrase "as the days come and go".
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: cutoff_saw_lead
         pattern: Melodic lead re-enters the mix.
         timing:
@@ -200,11 +200,11 @@ arrangement:
       - sound: main_hats
         pattern: Hi-hat rhythm accelerates throughout the section.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: falsetto_ooo
         pattern: Sustained background vocal.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: noise_swell
         pattern: Tension-building swell sweeping upward.
         timing:
@@ -275,7 +275,7 @@ arrangement:
         pattern: Melodic phrasing.
         automation: Cutoff filter rises to build tension. Gradually high-passed alongside the snare from 9.1.1 to 16.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: main_snare
         pattern: Begins hitting steadily on 8th notes halfway through the phrase.
         timing:
@@ -308,7 +308,7 @@ arrangement:
       - sound: cutoff_saw_lead
         pattern: Core melody.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
       - sound: secondary_lead
         pattern: Layers with the cutoff lead.
         timing:
@@ -342,4 +342,4 @@ arrangement:
       - sound: falsetto_ooo
         pattern: Sustained background vocal texture.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant

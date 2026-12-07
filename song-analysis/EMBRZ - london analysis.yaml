@@ -145,7 +145,7 @@ arrangement:
         pattern: constant, but granular pattern changes, beats 1-3 repeat, but 4 is unique.
           4th unique beat note ascends a bit higher
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
   - section_name: Intro
     duration_bars: 16
@@ -155,7 +155,7 @@ arrangement:
         pattern: constant, but granular pattern changes, beats 1-3 repeat, but 4 is unique.
           4th unique beat note ascends a bit higher
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: main_pluck
         pattern:
@@ -163,7 +163,7 @@ arrangement:
           single notes occur on beat 4, chords on beat 1
         automation: cutoff gradually rises
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: male_oooo_vocals
         pattern: stays on one note
@@ -189,12 +189,12 @@ arrangement:
       - sound: kick
         pattern: 4 on the floor
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: prime_hats
         pattern: 4 on the floor
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: ride_accents
         pattern: 4 on the floor, occurring with hats
@@ -204,13 +204,13 @@ arrangement:
       - sound: snare
         pattern: 4 on the floor
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: bass
         pattern: primarily note transitions occur on quarter notes
           bass plucks occur approx 1 eigth note prior to SOME bars, but not all.
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: main_pluck
         pattern:
@@ -224,7 +224,7 @@ arrangement:
 
       - sound: ducking_vocal_pad
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: piano_pad
         pattern: notes stay constant
@@ -233,7 +233,7 @@ arrangement:
           For 17.1.1 - 33.1.1, the low pass filter is opened and the pad is louder
         timing:
           description: bar
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: bell_pluck
         pattern: 16th note sequence occurring just before next bar
@@ -296,7 +296,7 @@ arrangement:
     elements:
       - sound: clock_shaker
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: kick
         pattern: 4 on the floor
@@ -306,12 +306,12 @@ arrangement:
       - sound: piano_pad
         pattern: pad
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: glassy_ghost_pluck
         pattern: on x.1.1 and approx x.4.3
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
   - section_name: break 2
     duration_bars: 16
@@ -321,7 +321,7 @@ arrangement:
         pattern: constant, but granular pattern changes, beats 1-3 repeat, but 4 is unique.
           4th unique beat note ascends a bit higher
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: main_pluck
         pattern:
@@ -329,7 +329,7 @@ arrangement:
           single notes occur on beat 4, chords on beat 1
         automation: cutoff gradually rises
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: male_oooo_vocals
         pattern: stays on one note
@@ -339,7 +339,7 @@ arrangement:
       - sound: ooo_aaa_vocals
         pattern: notes shift up and down
         timing:
-          active: ["1.1.1 - end"]
+          active: constant
 
       - sound: noise_sweep
         timing:

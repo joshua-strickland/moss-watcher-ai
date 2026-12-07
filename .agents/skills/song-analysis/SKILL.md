@@ -29,7 +29,7 @@ Read these files before creating or analyzing track data:
      - **Synth Plucks (`Synth - Pluck`, and closely paired `Synth - Arp`):** As the primary driving melodic element in Melodic House, carefully document the main pluck (and any secondary/transitionary plucks), capturing waveform/filter character, delay/reverb space, rhythmic `pattern` (syncopated motif vs. continuous pulse vs. spaced phrases), and cutoff `automation` across sections.
 4. Write all positions in **section-relative** `Bar.Beat.16th` notation (`1.1.1` is always the downbeat of the section):
    - **End-exclusive spans:** An 8-bar loop at the start of a section is `1.1.1 - 9.1.1` (never `1.1.1 - 8.4.4`), or `17.1.1 - end` to run through the end of the section.
-   - **Structured `timing` object:** Every element's `timing` must include at least one of `active`, `hits`, or `repeat` (not legacy free-text strings), using `mutes` to carve out pre-transition drop-outs (e.g., `mutes: ["16.3.1 - end"]`).
+   - **Structured `timing` object:** Every element's `timing` must include at least one of `active` (use `active: constant` when playing throughout the entire section rather than `["1.1.1 - end"]`), `hits`, or `repeat` (not legacy free-text strings), using `mutes` to carve out pre-transition drop-outs (e.g., `active: constant` paired with `mutes: ["16.3.1 - end"]`).
 
 ## 2. Mining Commonalities & Generating Reports
 This is the main goal of analyzing songs: to find commonalities between analyzed songs and create a report on the similarities between them.
