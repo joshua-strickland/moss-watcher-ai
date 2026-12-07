@@ -3,10 +3,115 @@
 track_metadata:
   artist: EMBRZ
   title: IOU
-  key_signature: E Major
+  key_signature: C# Major
   bpm: 120
   time_signature: 4/4
   genre: Melodic House
 
-arrangement:
+sounds:
+  soft_shaker:
+    category: Drums - Shakers
+    tonality: soft shaker
 
+  hats:
+    category: Drums - Hats
+    tonality: soft shaker
+
+  kick:
+    category: Drums - Kick
+
+  Bass:
+    category: Bass
+    tonality: warm, sounds like a fairly pure sine ish
+
+  gritty_low_mid_saw_pluck:
+    category: Synth - Pluck
+    tonality: gritty sort of that slow LFO based synth sound
+
+  clean_saw_pluck:
+    category: Synth - Pluck
+    tonality: cleaner mid-high saw pluck, low pass filter adjusts fairly frequently.
+      side chain to quarter notes applied
+
+  response_pluck:
+    category: Synth - Pluck
+    tonality: this is a relatively clean sounding pluck, little triangle wave soundy
+
+  vocals:
+    category: Vocals - Lead
+
+  background_vocals:
+    category: Vocals - Background
+
+  high_saw_pad:
+    category: Synth - Pad
+    tonality: high frequency quiet background pad
+      also sidechained to quarter notes
+
+  weird_snare:
+    category: Drums - Snare
+    tonality: this is a weird layer of snare, clap + maybe some odd saturation.
+      sounds almost "papery" like a piece of paper stretched tight being hit and breaking
+      multiple transients on it, gives it a clap like sound.
+      some high frequency content as well, maybe white noise
+
+  background_piano:
+    category: Keys - Piano
+    tonality: soft, subtle, quiet piano
+
+arrangement:
+  - section_name: intro
+    duration_bars: 8
+    elements:
+      - sound: clean_saw_pluck
+        automation: for most of the section the pluck is fairly filtered out via low pass
+          filter gradual ascent begins around 8.1.1 & accelerates rapidly after that as section 
+          end approaches
+        tonality: the side chain does not end after the kick
+          the final note is given a lengthy amount of reverb decay & delay
+        timing:
+          active:
+            - "1.1.1 - end"
+          mutes:
+            - 8.4.1
+
+      - sound: kick
+        automation: seems moderately high passed, not super brittle,
+          but lot of low end sub 300hz content removed
+        timing:
+          active:
+            - 1.1.1 - end
+
+      - sound: background_vocals
+        tonality: the final note is given a lengthy amount of reverb decay & delay
+        timing: 1.1.1 - end
+
+      - sound: synth_pad
+        timing:
+          active:
+            - 1.1.1 - end
+
+  - section_name: pre-verse
+    duration_bars: 8
+    elements:
+      - sound: synth_pad
+        timing:
+          active:
+            - 1.1.1 - end
+
+      - sound: kick
+        automation: seems moderately high passed, not super brittle,
+          but lot of low end sub 300hz content removed
+        timing:
+          active:
+            - 1.1.1 - end
+
+      - sound: gritty_low_mid_saw_pluck
+        timing:
+          active:
+            - 1.1.1 - end
+
+      - sound: soft_shaker
+        timing:
+          active:
+            - 1.1.1 - end
