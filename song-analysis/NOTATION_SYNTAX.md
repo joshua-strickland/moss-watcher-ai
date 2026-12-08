@@ -60,11 +60,12 @@ sounds:
       span_hz: [35, 180]
 ```
 
-Section elements reference a sound with `sound: <id>`. The library holds only what the sound *is*; what it *plays* belongs to the section, so `pattern` is always written on the element:
+Section elements reference a sound with `sound: <id>`. The library holds only what the sound *is*; what it *plays* belongs to the section, so `pattern` and `scale_degrees` are always written on the element:
 
 ```yaml
 - sound: prime_pluck
   pattern: shifts between 8th & quarter notes
+  scale_degrees: "1 - 6 - 3 - 7"
   notes: reverb amount changes to accent certain notes
   timing:
     hits: ["7.4.3"]
@@ -103,5 +104,14 @@ Rules:
 - A single-position mute means the hit at that position is dropped.
 - List spans in order and do not overlap them.
 - When the real timing is loose ("roughly every 3-4 bars"), write the best approximation in the strict fields and explain it in `description`.
+
+## 8. Scale Degrees (`scale_degrees`)
+
+Use `scale_degrees` on a section `element` (such as a bassline, chordal pad, drone, pluck, or arp) to record its repeating note or chord-root path across that section:
+
+- **Use Arabic numbers (`1`–`7`, or `8` for octave), never Roman numerals:**
+  - **Correct:** `"1 - 6 - 3 - 7"`, `"6 - 4 - 1 - 5, 6 - 4 - 1 - 3"`, or `5` (single pedal/drone note)
+  - **Incorrect:** `"i - VI - III - VII"` (reserve Roman numerals for section-level `chord_progression` when noting Major/minor chord qualities)
+- **Diatonic to `track_metadata.key_signature`:** Numbers are interpreted directly within the stated key scale (for example, in `G Minor`, `"1 - 6 - 3 - 7"` means `G - Eb - Bb - F`). Prefix with `b` or `#` **only** when a note is borrowed outside the track's key signature (e.g., `#7`).
 
 By following these strict parsing rules, an LLM or a timeline UI reading these YAML files can precisely recreate the timeline of a track without ambiguity.

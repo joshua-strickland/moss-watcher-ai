@@ -21,7 +21,7 @@ Read these files before creating or analyzing track data:
    # yaml-language-server: $schema=./song-schema.json
    ```
 2. Populate `track_metadata` (`artist`, `title`, `key_signature`, `bpm`, `time_signature`, `genre`).
-3. Define reusable instruments once under top-level `sounds:` (keyed by `snake_case` IDs) using only valid `category` enum values from [song-schema.json](../../../song-analysis/song-schema.json). Keep `pattern` out of `sounds:`—what a sound *plays* belongs on the section element. Record quantitative Hz measurements (especially kick and bass fundamentals) under `frequencies:` (`fundamental_hz`, `fundamental_range_hz`, `span_hz`) rather than burying numbers inside `tonality`.
+3. Define reusable instruments once under top-level `sounds:` (keyed by `snake_case` IDs) using only valid `category` enum values from [song-schema.json](../../../song-analysis/song-schema.json). Keep `pattern` and `scale_degrees` out of `sounds:`—what a sound *plays* belongs on the section element (use diatonic Arabic numbers relative to `key_signature` for `scale_degrees`, e.g., `"1 - 6 - 3 - 7"` or `5` for a pedal drone, never Roman numerals). Record quantitative Hz measurements (especially kick and bass fundamentals) under `frequencies:` (`fundamental_hz`, `fundamental_range_hz`, `span_hz`) rather than burying numbers inside `tonality`.
    - **Pay special attention to signature Melodic House sound groups when documenting tracks:**
      - **Progressive Drum & Percussion Stacking (`Drums - Hats`, `Drums - Shakers`, `Drums - Snare`, `Drums - Clap`, `Drums - Rides`):** Log distinct hat/shaker/snare layers separately so mid-section entries (e.g., `17.1.1 - end`) are preserved, and record when existing drums step up in volume, shed a hi-cut filter, or densify their rhythm in `notes`, `automation`, or `pattern_variation`.
      - **Novel / Non-Standard Percussion (`Drums - Other Percussive`):** Actively listen for and log odd percussive ear-candy outside the standard 4-on-the-floor kick/hat/snare kit—e.g., metallic/cowbell-like hits, tonal/cutoff/sonar toms, woodblocks, treble clicks, or steel-drum-like hits—noting their syncopated `pattern` and how they keep the groove feeling fresh.
@@ -40,10 +40,11 @@ When asked to find patterns or summarize tracks across `song-analysis/*.yaml`, f
 
 > **Skip Incomplete / Stub Files:** Before analyzing, filter out and skip any `.yaml` file whose `arrangement` property is empty (`null` or `[]`) or contains only placeholder sections with no `elements` populated. Do **not** include skipped stub songs in calculations or in the report's analyzed-songs list.
 
-### 1. Element Timelines (Beginnings and Ends)
+### 1. Element Timelines & Scale-Degree Paths
 - Track exactly **what elements play at what times**.
-- Identify patterns in how tracks are arranged and layered. For example, note when the main kick typically enters, when the sub bass is introduced, and when atmospheric pads or vocals swell in and out. Note what sections they typically occur in
+- Identify patterns in how tracks are arranged and layered. For example, note when the main kick typically enters, when the sub bass is introduced, and when atmospheric pads or vocals swell in and out. Note what sections they typically occur in.
 - Observe the duration of elements and how they define the energy of different sections (Intros, Verses, Breakdowns, Drops, Outros).
+- Compare `scale_degrees` on basslines, pads, drones, and plucks/arps (alongside section `chord_progression`) to identify common harmonic/root paths across sections (e.g., single-note pedal drones in Intros vs. 4-chord bass root loops like `1 - 6 - 3 - 7` or `6 - 4 - 1 - 5` in Verses/Drops).
 
 ### 2. Transitory Elements & Drop-outs (CRITICAL)
 The most important aspect of this analysis is identifying **transitory elements**—specifically when instruments cut out or come in *just before* a new section begins. You must place a heavy emphasis on finding where elements (such as kicks, sub bass, snares, or the entire mix) stop early.

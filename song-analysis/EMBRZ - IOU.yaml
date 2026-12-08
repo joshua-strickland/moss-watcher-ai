@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=/song-schema.json
+# yaml-language-server: $schema=./song-schema.json
 
 track_metadata:
   artist: EMBRZ
@@ -15,12 +15,12 @@ sounds:
 
   hats:
     category: Drums - Hats
-    tonality: soft shaker
+    tonality: sharp hats
 
   kick:
     category: Drums - Kick
 
-  Bass:
+  bass:
     category: Bass
     tonality: warm, sounds like a fairly pure sine ish
 
@@ -39,9 +39,13 @@ sounds:
 
   vocals:
     category: Vocals - Lead
+    tonality: soft female vocals, breathy
+      there is a harmony of some sort, sounds like smthng like harmony engine. 
+      has that subtle vocalsynth sound when isolating it.
 
   background_vocals:
     category: Vocals - Background
+    tonality: frequently vocal chops
 
   high_saw_pad:
     category: Synth - Pad
@@ -58,6 +62,14 @@ sounds:
   background_piano:
     category: Keys - Piano
     tonality: soft, subtle, quiet piano
+
+  vocal_reverb_hit_fx:
+    category: Vocals - Atmosphere
+    tonality: A aaa vowel sound with a sharp transient and a reverb throw
+
+  hypa_saw_lead:
+    category: Synth - Sustained
+    tonality: a hypa saw sounding sustained note, high energy
 
 arrangement:
   - section_name: intro
@@ -85,27 +97,422 @@ arrangement:
         timing:
           active: constant
 
-      - sound: synth_pad
+      - sound: high_saw_pad
         timing:
           active: constant
 
-  - section_name: pre-verse
-    duration_bars: 8
+      - sound: response_pluck
+        pattern: always on the 2 And, x.2.3
+        timing:
+          active: constant
+
+  - section_name: verse
+    duration_bars: 24
     elements:
-      - sound: synth_pad
+      - sound: high_saw_pad
         timing:
           active: constant
 
       - sound: kick
-        automation: seems moderately high passed, not super brittle,
-          but lot of low end sub 300hz content removed
         timing:
           active: constant
 
       - sound: gritty_low_mid_saw_pluck
+        pattern: has a 16th note mixed with 8th note rhythm. repeats approx every bar
+        timing:
+          active: constant
+
+      - sound: response_pluck
+        pattern: always on the 2 And (x.2.3)
+        timing:
+          repeat:
+            - start: "1.2.3"
+              every_bars: 1
+              length_bars: 0.25
+
+      - sound: clean_saw_pluck
+        pattern: There are two primary patterns
+          The first seems to a 5 note melody in 8th notes near the end of a 4 bar loop
+          The second is a constant 16th note pattern playing every bar at the beginning of each bar
+        automation: The high pass filter opens up very far near the end of every 8 bars as a transitory element
+          additionally, the filter opens moderately after 9.1.1 for the constant rhythm to become slightly
+          more audible
+        timing:
+          active: constant
+
+      - sound: weird_snare
         timing:
           active: constant
 
       - sound: soft_shaker
+        timing:
+          active: constant
+        pattern: on the up beats (eight notes), with a quick double 16th note around x.3.3 or so
+
+      - sound: bass
+        timing:
+          active: constant
+        scale_degrees: 4 - 5 - 6
+
+      - sound: vocals
+        timing:
+          active:
+            - 9.1.1 - end
+        automation: when there is a long pause until next vocals, 
+          vocal throw occurs with last bit of vocal sentence
+
+      - sound: background_piano
+        pattern: alternates between 2 simple note hits and a longer 4 quarter note ish melody
+        tonality: extremely quiet
+        timing:
+          hits:
+            - "4.3.1"
+            - "5.1.1"
+            - "8.1.1"
+            - "11.1.1"
+
+  - section_name: chorus a
+    duration_bars: 16
+    elements:
+      - sound: high_saw_pad
+        timing:
+          active: constant
+
+      - sound: kick
+        timing:
+          active: constant
+          mutes:
+            - "15.1.1 - end"
+
+      - sound: hats
+        pattern: 16th notes, with hits in a low velocity - high velocity - low velocity pattern,
+          giving a shaker feel / rhythm to it
+        timing:
+          active: constant
+          mutes:
+            - "16.3.1 - end"
+
+      - sound: gritty_low_mid_saw_pluck
+        pattern: has a 16th note mixed with 8th note rhythm. repeats approx every bar
+        timing:
+          active: constant
+
+      - sound: clean_saw_pluck
+        pattern: 16th note melody repeating at the start of every bar
+        pattern_variation: a new 16th note pattern appears briefly just before the next section
+        automation: right at the end of the section the high pass expands
+        timing:
+          active: constant
+
+      - sound: weird_snare
+        timing:
+          active: constant
+
+      - sound: soft_shaker
+        timing:
+          active: constant
+        pattern: on the up beats (eight notes), with a quick double 16th note around x.3.3 or so
+
+      - sound: bass
+        timing:
+          active: constant
+        mutes:
+          - "16.3.1 - end"
+        scale_degrees: 4 - 1 - 5 - 6 - 5
+
+      - sound: vocals
+        timing:
+          active: constant
+        automation: when there is a long pause until next vocals,
+          vocal throw occurs with last bit of vocal sentence
+
+      - sound: background_piano
+        pattern: alternates between a simple one note hit and a small melody
+          approx 4 quarter notes long
+        timing:
+          active:
+            - "1.1.1 - 9.1.1"
+
+  - section_name: break a
+    duration_bars: 8
+    global_transitions: at bar 8, drums are high passed
+    elements:
+      - sound: high_saw_pad
+        timing:
+          active: constant
+
+      - sound: kick
+        timing:
+          active: constant
+          mutes:
+            - "8.1.1 - end"
+
+      - sound: hats
+        pattern: 16th notes, with hits in a low velocity - high velocity - low velocity pattern,
+          giving a shaker feel / rhythm to it
+        timing:
+          active: constant
+          mutes:
+            - "8.3.1 - end"
+
+      - sound: gritty_low_mid_saw_pluck
+        pattern: has a 16th note mixed with 8th note rhythm. repeats approx every bar
+        timing:
+          active: constant
+
+      - sound: clean_saw_pluck
+        pattern: 16th note melody repeating at the start of every bar
+        pattern_variation: a new 16th note pattern appears briefly just before the next section
+        automation: right at the end of the section the high pass expands
+        timing:
+          active: constant
+
+      - sound: weird_snare
+        timing:
+          active: constant
+          mutes:
+            - "8.1.1 - end"
+
+      - sound: soft_shaker
+        timing:
+          active: constant
+        pattern: on the up beats (eight notes), with a quick double 16th note around x.3.3 or so
+
+      - sound: bass
+        timing:
+          active: constant
+        scale_degrees: 4 - 1 - 5 - 6 - 5
+
+      - sound: background_vocals
+        timing:
+          active: constant
+        automation: when there is a long pause until next vocals,
+          vocal throw occurs with last bit of vocal sentence
+
+      - sound: background_piano
+        pattern: approx 4 quarter notes melody, two different patterns at varying times
+        timing: constant
+
+      - sound: vocal_reverb_hit_fx
+        timing:
+          hits:
+            - "1.1.1"
+
+      - sound: hypa_saw_lead
+        timing:
+          active:
+            - "4.1.1 - 5.1.1"
+
+  - section_name: verse b
+    duration_bars: 16
+    elements:
+      - sound: high_saw_pad
+        timing:
+          active: constant
+
+      - sound: kick
+        timing:
+          active: constant
+          mutes:
+           - "8.4.1"
+
+      - sound: response_pluck
+        pattern: always on the 2 And (x.2.3)
+        timing:
+          repeat:
+            - start: "1.2.3"
+              every_bars: 1
+              length_bars: 0.25
+
+      - sound: clean_saw_pluck
+        pattern: There are two primary patterns
+          The first seems to a 5 note melody in 8th notes near the end of a 4 bar loop
+          The second is a constant 16th note pattern playing every bar at the beginning of each bar
+        automation: The high pass filter opens up very far near the end of every 8 bars as a transitory element
+          additionally, the filter opens moderately after 9.1.1 for the constant rhythm to become slightly 
+          more audible
+        timing:
+          active: constant
+
+      - sound: weird_snare
+        timing:
+          active: constant
+
+      - sound: soft_shaker
+        timing:
+          active: constant
+        pattern: on the up beats (eight notes), with a quick double 16th note around x.3.3 or so
+
+      - sound: bass
+        timing:
+          active: constant
+          mutes:
+            - "8.4.1"
+        scale_degrees: 4 - 5 - 6
+
+      - sound: vocals
+        timing:
+          active: constant
+        automation: when there is a long pause until next vocals,
+          vocal throw occurs with last bit of vocal sentence
+
+      - sound: background_piano
+        pattern: alternates between 2 simple note hits and a longer 4 quarter note ish melody
+        tonality: extremely quiet
+        timing:
+          hits:
+            - "4.3.1"
+            - "5.1.1"
+            - "8.1.1"
+            - "11.1.1"
+
+
+  - section_name: chorus b
+    duration_bars: 16
+    elements:
+      - sound: high_saw_pad
+        timing:
+          active: constant
+
+      - sound: kick
+        timing:
+          active: constant
+          mutes:
+            - "15.1.1 - end"
+
+      - sound: hats
+        pattern: 16th notes, with hits in a low velocity - high velocity - low velocity pattern,
+          giving a shaker feel / rhythm to it
+        timing:
+          active: constant
+          mutes:
+            - "16.3.1 - end"
+
+      - sound: gritty_low_mid_saw_pluck
+        pattern: has a 16th note mixed with 8th note rhythm. repeats approx every bar
+        timing:
+          active: constant
+
+      - sound: clean_saw_pluck
+        pattern: 16th note melody repeating at the start of every bar
+        pattern_variation: a new 16th note pattern appears briefly just before the next section
+        automation: right at the end of the section the high pass expands
+        timing:
+          active: constant
+
+      - sound: weird_snare
+        timing:
+          active: constant
+
+      - sound: soft_shaker
+        timing:
+          active: constant
+        pattern: on the up beats (eight notes), with a quick double 16th note around x.3.3 or so
+
+      - sound: bass
+        timing:
+          active: constant
+        mutes:
+          - "16.3.1 - end"
+        scale_degrees: 4 - 1 - 5 - 6 - 5
+
+      - sound: vocals
+        timing:
+          active: constant
+        automation: when there is a long pause until next vocals,
+          vocal throw occurs with last bit of vocal sentence
+
+      - sound: background_piano
+        pattern: alternates between a simple one note hit and a small melody
+          approx 4 quarter notes long
+        timing:
+          active:
+           - "1.1.1 - 9.1.1"
+
+  - section_name: break b
+    duration_bars: 8
+    global_transitions: at bar 8, drums are high passed
+    elements:
+      - sound: high_saw_pad
+        timing:
+          active: constant
+
+      - sound: kick
+        timing:
+          active: constant
+          mutes:
+            - "8.1.1 - end"
+
+      - sound: hats
+        pattern: 16th notes, with hits in a low velocity - high velocity - low velocity pattern,
+          giving a shaker feel / rhythm to it
+        timing:
+          active: constant
+          mutes:
+            - "8.3.1 - end"
+
+      - sound: gritty_low_mid_saw_pluck
+        pattern: has a 16th note mixed with 8th note rhythm. repeats approx every bar
+        timing:
+          active: constant
+
+      - sound: clean_saw_pluck
+        pattern: 16th note melody repeating at the start of every bar
+        pattern_variation: a new 16th note pattern appears briefly just before the next section
+        automation: right at the end of the section the high pass expands
+        timing:
+          active: constant
+
+      - sound: weird_snare
+        timing:
+          active: constant
+          mutes:
+            - "8.1.1 - end"
+
+      - sound: soft_shaker
+        timing:
+          active: constant
+        pattern: on the up beats (eight notes), with a quick double 16th note around x.3.3 or so
+
+      - sound: bass
+        timing:
+          active: constant
+        scale_degrees: 4 - 1 - 5 - 6 - 5
+
+      - sound: background_vocals
+        timing:
+          active: constant
+        automation: when there is a long pause until next vocals,
+          vocal throw occurs with last bit of vocal sentence
+
+      - sound: background_piano
+        pattern: approx 4 quarter notes melody, two different patterns at varying times
+        timing: constant
+
+      - sound: vocal_reverb_hit_fx
+        timing:
+          hits:
+            - "1.1.1"
+
+      - sound: hypa_saw_lead
+        timing:
+          active:
+            - "4.1.1 - 5.1.1"
+
+  - section_name: outro
+    duration_bars: 8
+    elements:
+      - sound: vocals
+        timing:
+          active: constant
+        automation: when there is a long pause until next vocals,
+          vocal throw occurs with last bit of vocal sentence
+
+      - sound: background_piano
+        pattern: new pattern from before, dotted 8th note rhythm
+        timing:
+          active: constant
+
+      - sound: high_saw_pad
         timing:
           active: constant
