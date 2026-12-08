@@ -16,6 +16,6 @@ You are collaborating on **Moss Watcher**, an artist and creative project combin
 
 ## Workspace Map & Skills
 Specialized procedures live as auto-discovered skills in `.agents/skills/`:
-- **Song Analysis (`.agents/skills/song-analysis/SKILL.md`):** Authoring, validating, and mining Melodic House `.yaml` track breakdowns in `song-analysis/` and running STFT audio analysis via `python/frequency-analysis.py`.
+- **Song Analysis (`.agents/skills/song-analysis/SKILL.md`):** Authoring, validating, and mining Melodic House `.yaml` track breakdowns in `song-analysis/` (arrangement timelines, pre-drop drop-outs, and `scale_degrees` / harmonic commonalities) and running STFT audio analysis via `python/frequency-analysis.py`.
 - **Melodic House Production (`.agents/skills/melodic-house-production/SKILL.md`):** Composing, arranging, sound-designing, and mixing tracks using the reference playbooks in `arrangement-and-sound-design/`.
 - **Visual & Social Content (`.agents/skills/visual-and-social/SKILL.md`):** Designing "Explorer" lore, visual generation prompts (`visual/prompts/`), beat-synced storyboards (`visual/storyboards/`), and high-retention social hooks.

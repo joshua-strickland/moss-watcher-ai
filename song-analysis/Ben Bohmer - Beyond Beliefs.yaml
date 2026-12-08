@@ -3,7 +3,7 @@
 track_metadata:
   artist: Ben Bohmer
   title: Beyond Beliefs
-  key_signature: D# Major
+  key_signature: C# Major
   bpm: 124
   time_signature: 4/4
   genre: Melodic House
@@ -185,6 +185,7 @@ arrangement:
       - sound: bass
         timing:
           active: constant
+        scale_degrees: 4 - 1 - 6 - 4 -1
 
       - sound: prime_pluck
         pattern: shifts between 8th & quarter notes.
@@ -278,6 +279,7 @@ arrangement:
         timing:
           active:
             - "17.1.1 - 31.1.1"
+        scale_degrees: 4 - 1 - 6 - 4 - 1
 
       - sound: heavenly_swell
         pattern: comes in once after the prime synth pluck cuts out
@@ -347,6 +349,7 @@ arrangement:
       - sound: bass
         timing:
           active: constant
+        scale_degrees: 4 - 1 - 6 - 4 - 1
 
       - sound: prime_pluck
         pattern: shifts between 8th & quarter notes.
