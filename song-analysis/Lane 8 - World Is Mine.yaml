@@ -3,12 +3,192 @@
 track_metadata:
   artist: Lane 8
   title: World Is Mine
-  key_signature:
-  bpm:
+  key_signature: F Major
+  bpm: 125
   time_signature: 4/4
   genre: Melodic House
 
+sounds:
+  vocals:
+    category: Vocals - Lead
+    tonality: super nice harmony, mildly breathy female vocals
+
+  bass:
+    category: Bass
+
+  lead_saw_pluck:
+    category: Synth - Pluck
+    tonality: there is some glide onto the synth from each note,
+      its maybe a tad more cut off (via low cut) than typical
+      This may actually be both bass and melody outside of the chorus
+      which is super unusual. IT sounds like the lower notes in the melody 
+      are making up the bass content of the whole verse / build up.
+      During chorus, a high pass is applied
+      When low pass is opened up, I hear a bit of sway in the pitch, 
+      either some dissonance from multiple oscillators or a drifting 
+      pitch via automation I'd guess.
+
+  lead_saw_pluck_swell:
+    category: Synth - Swell
+    tonality: the same as lead_saw_pluck, just swell, gradual raise of low pass.
+      could well be a reversed audio of the pluck itself, but that'd 
+      be difficult / impossible to know for sure which technique was used.
+
+  shaker:
+    category: Drums - Shakers
+
+  buildup_snare:
+    category: Drums - Snare
+
+  clap:
+    category: Drums - Clap
+
+  ending_heavenly_fx:
+    category: FX - Synth
+
+  ducking_distorted_saw_pad:
+    category: Synth - Pad
+    tonality: This is a band passed distorted saw i believe ran through a 
+      16th note volume ducking LFO
+
+  high_saw_pad:
+    category: Synth - Pad
+    tonality: a high pass at a fairly high frequency applied to a saw pad
+
+  space_woo_fx:
+    category: FX - Synth
+    tonality: Its this sort of wooshing almost muted siren like sound, very cut off
+      has a fair amount of decay or reverb. 
+      the sound as a whole is fairly quiet
+
+  vocal_shimmer_fx:
+    category: FX - Vocal
+    tonality: a granulated pad fx of a vocal with some reverb applied to it
+
+  clinky_percussive:
+    category: Drums - Other Percussive
+    tonality: a sort of clinky almost like silverware or kitchen cups clinking sound
+
+  vocal_sustain:
+    category: Vocals - Atmosphere
+    tonality: one of the breathy aa vowel sounds is given a TON of reverb and 
+      sustained in the background
+
 arrangement:
   - section_name: intro
+    duration_bars: 10
+    elements:
+      - sound: ducking_distorted_saw_pad
+        timing:
+          active: constant
+
+      - sound: lead_saw_pluck
+        timing:
+          active:
+            - 3.1.1 - end
+
+      - sound: space_woo_fx
+        timing:
+          hits:
+            - 2.4.1
+
+      - sound: vocal_shimmer_fx
+        timing: 8.2.1
+
+      - sound: lead_saw_pluck_swell
+        timing:
+          hits:
+          - 2.2.1
+
+
+
+  - section_name: verse
+    duration_bars: 8
+    elements:
+      - sound: ducking_distorted_saw_pad
+        timing:
+          active: constant
+
+      - sound: lead_saw_pluck
+        timing:
+          active: constant
+
+      - sound: vocals
+        timing:
+          active: constant
+
+      - sound: shaker
+        timing:
+          active:
+          - 9.1.1 - end
+
+      - sound: snare
+        timing:
+          active: 
+          - 9.1.1 - end
+
+      - sound: clinky_percussive
+        notes: this is a sort of descending clink sound used as a 
+          transitionary element just prior to the next section
+        pattern: eighth & 16th note rhythm
+        timing:
+          hits:
+            - 10.3.1
+
+  - section_name: buildup a
+    duration_bars: 12
+    elements:
+      - sound: vocal_sustain
+        timing:
+          active:
+           - "1.1.1 - 9.1.1"
+
+      - sound: ducking_distorted_saw_pad
+        timing:
+          active: constant
+
+      - sound: lead_saw_pluck
+        timing:
+          active: constant
+
+      - sound: vocals
+        notes: the vocals switch to a new melody & wording here.
+          this is a key indication of the buildup
+        timing:
+          active: constant
+
+      - sound: shaker
+        timing:
+          active: constant
+        automation: the shaker is either louder or high pass is risen  
+
+      - sound: snare
+        timing:
+          active:
+            - 9.1.1 - 15.1.1
+
+      - sound: clap
+        timing:
+          active: constant
+
+      - sound: clinky_percussive
+        notes: this is a sort of descending clink sound used as a
+          transitionary element just prior to the next section
+        pattern: eighth & 16th note rhythm
+        timing:
+          hits:
+            - 8.3.1
+            - 16.3.1
+
+      - sound: kick
+        timing:
+          active:
+            - 9.1.1 - 15.1.1
+
+      - sound: vocal_shimmer_fx
+        timing: 14.2.1
+
+
+
 
 

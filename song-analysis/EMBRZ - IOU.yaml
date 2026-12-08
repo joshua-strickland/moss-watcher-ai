@@ -65,7 +65,7 @@ sounds:
     tonality: soft, subtle, quiet piano
 
   vocal_reverb_hit_fx:
-    category: Vocals - Atmosphere
+    category: FX - Vocal
     tonality: A aaa vowel sound with a sharp transient and a reverb throw
 
   hypa_saw_lead:
