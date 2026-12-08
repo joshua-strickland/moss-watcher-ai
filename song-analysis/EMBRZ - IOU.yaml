@@ -19,6 +19,7 @@ sounds:
 
   kick:
     category: Drums - Kick
+    tonality: not a lot of "click" / high end freq presence
 
   bass:
     category: Bass
