@@ -136,7 +136,10 @@ arrangement:
             - 10.3.1
 
   - section_name: buildup a
-    duration_bars: 12
+    duration_bars: 24
+    global_transitions: most sounds begin getting cut out at approx 23.1.1. 
+      a clap at the 4th beat prior to next section serves as a transitionary 
+      element
     elements:
       - sound: vocal_sustain
         timing:
@@ -149,7 +152,8 @@ arrangement:
 
       - sound: lead_saw_pluck
         timing:
-          active: constant
+          active:
+            - 1.1.1 - 23.1.1
 
       - sound: vocals
         notes: the vocals switch to a new melody & wording here.
@@ -160,16 +164,22 @@ arrangement:
       - sound: shaker
         timing:
           active: constant
-        automation: the shaker is either louder or high pass is risen  
+        automation: the shaker is either louder or high pass is risen
 
       - sound: snare
+        pattern: 4 on the floor
+        pattern_variation: there is a 16th note quick fill occasionally up until about 17.1.1
         timing:
           active:
             - 9.1.1 - 15.1.1
 
       - sound: clap
         timing:
-          active: constant
+          active:
+            - 1.1.1 - 23.1.1
+          hits:
+            - 24.4.1
+
 
       - sound: clinky_percussive
         notes: this is a sort of descending clink sound used as a
@@ -183,10 +193,14 @@ arrangement:
       - sound: kick
         timing:
           active:
-            - 9.1.1 - 15.1.1
+            - 9.1.1 - 23.1.1
 
       - sound: vocal_shimmer_fx
         timing: 14.2.1
+
+      - sound: sharp_hats
+        timing: 17.1.1
+        pattern: up beats
 
 
 
